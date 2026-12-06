@@ -1,38 +1,7 @@
 LineageOS 23.2 -- unofficial build by i928
 Device: crosshatch
-Build:  lineage-23.2-20261206_001146-UNOFFICIAL-crosshatch.zip (2026-12-05 16:07 PST)
-Changes since: 2026-12-03 18:58 PST
-
-project device/google/crosshatch/
-  3da0938c6 crosshatch: seed obb-legacy-rmdir.sh into KernelSU service.d
-  083f921d3 crosshatch: add NfcOverlayCrosshatch RRO
-
-project device/google/sunfish/
-  dcf5e3f4 release.txt: ship the SysUpd app updates
+Build:  lineage-23.2-20261206_154818-UNOFFICIAL-crosshatch.zip (2026-12-06 07:48 PST)
+Changes since: 2026-12-05 16:07 PST
 
 project kernel/google/msm-4.14/
-  27403805ea96 defconfig: b1c1, sunfish: SBalance ignore list mirrors vendor config
-  e372de31503c sbalance: evacuate excluded CPUs, hand IRQs back, ignore list
-  ea190f2beb4c defconfig: b1c1, sunfish: build in SBalance, idle at boot
-  e43e3a58428b sbalance: add IRQ_SBALANCE_BOOT_ENABLED
-  4ef3d8fd190e sbalance: runtime knobs (enabled, poll_ms, thresh, exclude)
-  5687bb1e2398 sbalance: Fix severe misattribution of movable IRQs to the last active CPU
-  84a22dbf8b13 sbalance: Don't race with CPU hotplug
-  459fa7e2b8f3 sbalance: Convert various IRQ counter types to unsigned ints
-  1d6eea084fb8 sbalance: Use a deferrable timer to avoid waking idle CPUs
-  0e69cf04d337 sbalance: Use non-atomic cpumask_clear_cpu() variant
-  40aff04195d8 sbalance: Allow IRQs to be moved off of excluded CPUs
-  212985f4caf3 defconfig: sunfish, b1c1: add the -opt variants and lopro A/B records
-  c5640245d76c KernelSU-Next: move to legacy-uapi5-susfs
-  8eb5848845fe ARM64: configs: b1c1: enable KernelSU-Next + SUSFS, exFAT and NTFS
-  f1f6f955cb38 KernelSU-Next: uapi5 (5a21ddac) for KSU-Next 3.4.1
-  8c42f55b6fec KernelSU-Next: sepol-nopin (43cebe8d)
-  91299009ccdb KernelSU-Next: policy-noio (4e77087c)
-  abfb80c4f12a fs/exec: run KSU adb_root on every exec, not only while the ksud hook is up
-  a815e8992059 KernelSU-Next: bump to legacy-susfs-v2-3.4 (bd8c0572, UAPI 4)
-  aa38894b9145 mm: susfs: add SUS_MEMFD
-  ec1e7a2da4ed fs: susfs: add the KernelSU support layer
-  91bae97bfb02 sunfish_defconfig: enable all EROFS options
-  76cede9f43b4 sunfish_defconfig: enable NTFS
-  3caa502164a1 fs/exfat: add exFAT support
-  ce334dd5ecff drm: rmfb: leave in-use framebuffers on screen (CLOSEFB semantics)
+  2ef63b3e7276 drm/msm/sde: fetch legacy output/retire fences without a commit
