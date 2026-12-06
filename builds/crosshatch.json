@@ -1,22 +1,18 @@
-{
-  "response": [
-    {
-      "datetime": 1792022219,
-      "filename": "lineage-22.2-20261015_000208-UNOFFICIAL-crosshatch.zip",
-      "id": "0c7cb2045af8bc1c860a253cee311e18234adce1e5372cbe375a52e63aaf0bc3",
-      "romtype": "UNOFFICIAL",
-      "size": 2866277914,
-      "url": "https://sourceforge.net/projects/androidos/files/crosshatch/android15/lineage-22.2-20261015_000208-UNOFFICIAL-crosshatch.zip/download",
-      "version": "22.2"
-    },
-    {
-      "datetime": 1796353088,
-      "filename": "lineage-23.2-20261204_030454-UNOFFICIAL-crosshatch.zip",
-      "id": "1b427409d271263a4676c216ec806c49b035299ea21b4b48a52e7d1c66dfdc3b",
-      "romtype": "UNOFFICIAL",
-      "size": 2009024696,
-      "url": "https://sourceforge.net/projects/androidos/files/crosshatch/android16/lineage-23.2-20261204_030454-UNOFFICIAL-crosshatch.zip/download",
-      "version": "23.2"
-    }
-  ]
-}
+[
+  {
+    "datetime": 1796515668,
+    "type": "UNOFFICIAL",
+    "version": "23.2",
+    "files": [
+      {
+        "filename": "lineage-23.2-20261206_001146-UNOFFICIAL-crosshatch.zip",
+        "os_patch_level": "2026-11-01",
+        "os_sdk_level": 36,
+        "sha256": "3874413cf597679d5455bda950f722184d5d018c6f0aeb37aea6985a222f569c",
+        "size": 2107582653,
+        "url": "https://sourceforge.net/projects/androidos/files/crosshatch/android16/lineage-23.2-20261206_001146-UNOFFICIAL-crosshatch.zip/download",
+        "ota_property_files": "payload_metadata.bin:3757:78946,payload.bin:3757:2107575658,payload_properties.txt:2107579473:155,apex_info.pb:2006:1131,care_map.pb:3184:526,metadata:69:682,metadata.pb:819:1139"
+      }
+    ]
+  }
+]
