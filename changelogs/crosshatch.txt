@@ -1,0 +1,25 @@
+LineageOS 24.0 -- unofficial build by i928
+Device: crosshatch
+Build:  lineage-24.0-20261213_050301-UNOFFICIAL-crosshatch.zip (2026-12-12 20:57 PST)
+Changes since: 2026-12-05 20:57 PST
+
+project device/google/coral/
+  bd99ca05 coral: sepolicy: let the camera HAL read zygote_config_prop
+  60b52312 coral: CORAL_KERNEL switch (msm-4.14 / msm-4.19)
+  9c757925 coral: sepolicy: label the msm-4.19 camera video4linux nodes
+  6a6d2d27 coral: power config for the msm-4.19 L3 devfreq names
+  91e28a3d coral: sepolicy for msm-4.19
+  d852ddb3 coral: add the floral Motion Sense plugin
+
+project device/google/crosshatch/
+  f2cd58f0 crosshatch: Updater changelog from the lineage-24.0 feed
+  cc15ce10 crosshatch: Updater feed lineage-24.0
+
+project hardware/qcom/audio/
+  6e59c1a1c hal: skip app type cfg for capture usecases without a stream
+
+project kernel/google/msm-4.14/
+  660a77a40b3c ASoC: cs35l36: name the amp from cirrus,name again (floral)
+  cf8d3cd2ce3f Revert "clk: qcom: mdss: Omit support for unused PLLs"
+  d8762636b679 mm: declare isolate_lru_page() for CONFIG_PROCESS_RECLAIM
+  fc72126c6a75 drm/msm/sde: fetch legacy output/retire fences without a commit
