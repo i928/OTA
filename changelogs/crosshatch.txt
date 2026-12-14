@@ -1,25 +1,24 @@
 LineageOS 24.0 -- unofficial build by i928
 Device: crosshatch
-Build:  lineage-24.0-20261213_050301-UNOFFICIAL-crosshatch.zip (2026-12-12 20:57 PST)
-Changes since: 2026-12-05 20:57 PST
+Build:  lineage-24.0-20261214_014713-UNOFFICIAL-crosshatch.zip (2026-12-13 17:42 PST)
+Changes since: 2026-12-12 20:57 PST
 
 project device/google/coral/
-  bd99ca05 coral: sepolicy: let the camera HAL read zygote_config_prop
-  60b52312 coral: CORAL_KERNEL switch (msm-4.14 / msm-4.19)
-  9c757925 coral: sepolicy: label the msm-4.19 camera video4linux nodes
-  6a6d2d27 coral: power config for the msm-4.19 L3 devfreq names
-  91e28a3d coral: sepolicy for msm-4.19
-  d852ddb3 coral: add the floral Motion Sense plugin
+  25eed91e coral: build time in the zip and version name
+  7e8429d3 coral: no partition reserve, GApps and apps are baked in
+  d7de8c62 coral: preinstalled apps, KernelSU autoinstall and /data/adb seed (as sunfish)
+  0d689398 coral: postinstall mounts system and vendor as erofs
+  feee3561 coral: system/product/system_ext/vendor on erofs
+  f44359e4 coral: bake in MindTheGapps, CORAL_GAPPS=full|mini|none
 
 project device/google/crosshatch/
-  f2cd58f0 crosshatch: Updater changelog from the lineage-24.0 feed
-  cc15ce10 crosshatch: Updater feed lineage-24.0
-
-project hardware/qcom/audio/
-  6e59c1a1c hal: skip app type cfg for capture usecases without a stream
+  56ec44fd crosshatch: sepolicy: let the camera HAL read zygote_config_prop
 
 project kernel/google/msm-4.14/
-  660a77a40b3c ASoC: cs35l36: name the amp from cirrus,name again (floral)
-  cf8d3cd2ce3f Revert "clk: qcom: mdss: Omit support for unused PLLs"
-  d8762636b679 mm: declare isolate_lru_page() for CONFIG_PROCESS_RECLAIM
-  fc72126c6a75 drm/msm/sde: fetch legacy output/retire fences without a commit
+  5e4e1c214a89 ASoC: cs35l36: name the amp from cirrus,name again (floral)
+  36edfd8ec8be Revert "clk: qcom: mdss: Omit support for unused PLLs"
+  5b5f0a35226f mm: declare isolate_lru_page() for CONFIG_PROCESS_RECLAIM
+  969f68d66edd drm/msm/sde: fetch legacy output/retire fences without a commit
+
+project vendor/google/crosshatch/
+  9f3b94a crosshatch: load a Free (France) modem config for VoLTE

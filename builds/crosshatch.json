@@ -1,17 +1,17 @@
 [
   {
-    "datetime": 1797137870,
+    "datetime": 1797212523,
     "type": "UNOFFICIAL",
     "version": "24.0",
     "files": [
       {
-        "filename": "lineage-24.0-20261213_050301-UNOFFICIAL-crosshatch.zip",
+        "filename": "lineage-24.0-20261214_014713-UNOFFICIAL-crosshatch.zip",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "sha256": "77c48962a1b77016d2907821df4371611e5a3b1302b6386c019f3b3d61f8fb31",
-        "size": 2131782831,
-        "url": "https://sourceforge.net/projects/androidos/files/crosshatch/android17/lineage-24.0-20261213_050301-UNOFFICIAL-crosshatch.zip/download",
-        "ota_property_files": "payload_metadata.bin:3893:79978,payload.bin:3893:2131775700,payload_properties.txt:2131779651:155,apex_info.pb:2013:1252,care_map.pb:3312:534,metadata:69:682,metadata.pb:819:1146"
+        "sha256": "aaf2b55e31da36da6bf7cdc6f990090443576fe37b730db89436ae8c8c419afa",
+        "size": 2131788501,
+        "url": "https://sourceforge.net/projects/androidos/files/crosshatch/android17/lineage-24.0-20261214_014713-UNOFFICIAL-crosshatch.zip/download",
+        "ota_property_files": "payload_metadata.bin:3893:79978,payload.bin:3893:2131781370,payload_properties.txt:2131785321:155,apex_info.pb:2013:1252,care_map.pb:3312:534,metadata:69:682,metadata.pb:819:1146"
       }
     ]
   }
